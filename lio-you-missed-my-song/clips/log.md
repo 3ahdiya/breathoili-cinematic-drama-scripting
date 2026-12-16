@@ -34,3 +34,4 @@ Final from draft = 1080p only; Scene 3 (11s) quoted $5.94 (~$0.54/s) → all 4 f
 - Scene 4b v4 (no guide clip, stronger Mina wardrobe text): gen_216c86fcba754068ab21, $0.97. User: skip Scene 2 redo (keep v2 gen_84ed085cdb1245318ac1); Scene 3 v5 delivered.
 - Scene 4b v4 REFUSED (likely 'no other clothes' wording about a child). Not charged. Retrying with plain wording.
 - Scene 4b v5 (plain wording): gen_4963250d0b614750ab69, $0.97
+- Scene 4b v5 SUCCEEDED ($0.97): gen_4963250d0b614750ab69
