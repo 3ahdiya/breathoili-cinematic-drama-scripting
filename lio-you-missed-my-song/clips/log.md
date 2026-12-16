@@ -35,3 +35,10 @@ Final from draft = 1080p only; Scene 3 (11s) quoted $5.94 (~$0.54/s) → all 4 f
 - Scene 4b v4 REFUSED (likely 'no other clothes' wording about a child). Not charged. Retrying with plain wording.
 - Scene 4b v5 (plain wording): gen_4963250d0b614750ab69, $0.97
 - Scene 4b v5 SUCCEEDED ($0.97): gen_4963250d0b614750ab69
+
+## Kept drafts (2026-12-16) -> 1080p finals quoted $27.56 total (not yet made; balance $1.03)
+- Scene 1: gen_8164757468c242c58bd2 (12s) $6.24 — draft made 2026-12-12, final must be made by ~2026-12-19
+- Scene 2: gen_84ed085cdb1245318ac1 (15s) $7.80 — draft 2026-12-12, by ~2026-12-19
+- Scene 3: gen_2526c20eab3f488e98ca (11s) $5.72 — draft 2026-12-14, by ~2026-12-21
+- Scene 4a: gen_78f8ce7ef222430e927d (5s) $2.60 — draft 2026-12-12, by ~2026-12-19
+- Scene 4b: gen_4963250d0b614750ab69 (10s) $5.20 — draft 2026-12-14, by ~2026-12-21
