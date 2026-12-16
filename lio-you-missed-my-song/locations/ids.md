@@ -1,0 +1,6 @@
+- hall: gen_08c4972f0c9246db96cd (ok)
+- lobby v1: gen_7dd0da3d644247aa88e4 (came out as 3 stacked panels)
+- fire exit: gen_52af0aad3b4c47928ed1 (ok)
+- parking v1: gen_8bfb1164899648448c6b (high aerial angle)
+- lobby v2: gen_ce42a4f3f5394d90bf95  <- current
+- parking v2 (eye level): gen_27472512ce894c19a767  <- current

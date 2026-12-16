@@ -1,0 +1,12 @@
+# Brief — "You Missed My Song" (Lio Plus, walnut)
+- Length: ~30s micro-drama, 9:16. Tone 3 (mixed). Claims B.
+- Story: Marc misses his daughter's solo smoking outside → mentor Greg in parking lot ("it's the reach") → hands him a walnut Lio → spring concert, Marc stays the whole song.
+- Cast: Marc 52 (protagonist), Ellie 10 (daughter), Karen 50 (wife, silent), Greg 56 (mentor), + hook extras (Parent w/ stroller in Hook B, Mom in Hook C).
+- Locations: school auditorium (hook + payback), school lobby, fire exit (Hook B), parking lot at night.
+- Product: Lio Plus walnut device, first seen 0:18 (~60%), named once.
+- Hooks: 3 (A situational shame, B caught in the act, C public remark) → 3 ads.
+- Generation: user chose Revana for video.
+- Note: copy chief pass (scripting Step 6) skipped by user.
+- UPDATE: cast recast Middle Eastern, family living in Dubai. Names: Marc→Zain (35), Ellie→Mina (10), Karen→Layla (33), Greg→Majed (36). "Ellie Brooks" → "Mina Haddad". Original-name script kept as script-v1-original-names.md.
+- OPEN: "Thirty years" (Zain) and "my son's graduation" (Majed) don't fit mid-30s ages — user to decide before Step 6.
+- Lines changed (user chose opt 1): 'Fifteen years, and I still walk out.' / 'Walked out of my son's recital.'
